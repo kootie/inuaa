@@ -196,3 +196,4 @@ await loadState();
 server.listen(port, "0.0.0.0", () => {
   console.log(`Roundup API listening on http://localhost:${port}`);
 });
+send(response, 404, { error: "Not found" });
